@@ -6,34 +6,63 @@
   <meta name="description" content="Jiang Yutong 的 UI 与交互设计作品集">
   <title>Jiang Yutong · 设计作品集</title>
   <link rel="stylesheet" href="./style.css">
-  <script src="./board.js" defer></script>
+  <link rel="stylesheet" href="./pumpkin-loop/cover.css">
+  <script src="./preview.js" defer></script>
 </head>
 <body>
   <main>
-    <div class="opening">
-      <header class="site-header">
-        <a href="./">Jiang Yutong</a>
-        <nav aria-label="主导航">
-          <a href="#board">项目</a>
-          <a href="#about">关于我</a>
-          <a href="#contact">联系</a>
-        </nav>
-      </header>
-      <h1 class="visually-hidden">Jiang Yutong · 设计作品集</h1>
-      <div class="board-stage">
-        <nav class="board" id="board" aria-label="棋盘导航">
-          <a draggable="false" class="piece wayfolio" href="#wayfolio" lang="en"><span class="piece-face"><span class="token" aria-hidden="true"></span><span class="piece-label">Wayfolio</span></span></a>
-          <a draggable="false" class="piece wardrobe" href="#wardrobe" lang="en"><span class="piece-face"><span class="token" aria-hidden="true"></span><span class="piece-label">Smart Wardrobe</span></span></a>
-          <a draggable="false" class="piece womb" href="#womb" lang="en"><span class="piece-face"><span class="token" aria-hidden="true"></span><span class="piece-label">Metal Womb</span></span></a>
-          <a draggable="false" class="piece about" href="#about" lang="en"><span class="piece-face"><span class="token" aria-hidden="true"></span><span class="piece-label">About Me</span></span></a>
-          <a draggable="false" class="piece contact" href="#contact" lang="en"><span class="piece-face"><span class="token" aria-hidden="true"></span><span class="piece-label">Contact Me</span></span></a>
-        </nav>
+    <header class="site-header">
+      <a href="./">Jiang Yutong</a>
+      <nav aria-label="主导航">
+        <a href="#projects">项目</a>
+        <a href="#about">关于我</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+    <section class="showcase" id="projects" aria-labelledby="page-title">
+      <div class="introduction">
+        <h1 id="page-title">UI 与交互设计</h1>
+        <p>品牌、数字界面与实体体验</p>
       </div>
-      <p class="explore">点击棋子探索作品集</p>
-    </div>
+      <div class="gallery">
+        <nav class="project-index" aria-label="精选项目">
+          <a href="./pumpkin-loop/index.html" data-project="pumpkin-loop" data-active><span lang="en">Pumpkin Loop</span><small>社区循环服务设计</small></a>
+          <a href="#wayfolio" data-project="wayfolio"><span lang="en">Wayfolio</span><small>旅行服务设计</small></a>
+          <a href="#wardrobe" data-project="wardrobe"><span lang="en">Smart Wardrobe</span><small>功能图标系统</small></a>
+          <a href="#womb" data-project="womb"><span lang="en">Metal Womb</span><small>推想性交互装置</small></a>
+        </nav>
+        <div class="previews">
+          <a class="cover pumpkin-cover" href="./pumpkin-loop/index.html" data-cover="pumpkin-loop" data-active>
+            <img class="pumpkin-cover-image" src="./pumpkin-loop/assets/hero.webp" alt="" width="1780" height="1383" fetchpriority="high">
+            <span class="cover-category">社区循环服务设计</span>
+            <strong lang="en">Pumpkin<br>Loop</strong>
+            <span class="cover-caption">查看项目 <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="cover travel-cover" href="#wayfolio" data-cover="wayfolio">
+            <span class="cover-category">旅行服务设计</span>
+            <strong lang="en">Wayfolio</strong>
+            <span class="cover-caption">行程规划 · 旅行套装 <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="cover closet-cover" href="#wardrobe" data-cover="wardrobe">
+            <span class="cover-category">功能图标系统</span>
+            <strong lang="en">Smart<br>Wardrobe</strong>
+            <span class="cover-caption">衣物状态 · 穿搭体验 <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="cover metal-cover" href="#womb" data-cover="womb">
+            <span class="cover-category">推想性交互装置</span>
+            <strong lang="en">Metal<br>Womb</strong>
+            <span class="cover-caption">金属结构 · 心跳模拟 <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
     <div class="portfolio-sections">
       <section id="work" aria-labelledby="work-title">
         <h2 id="work-title">精选项目</h2>
+        <article>
+          <h3><a href="./pumpkin-loop/index.html" lang="en">Pumpkin Loop</a></h3>
+          <p>把万圣节南瓜的购买、创作和回收接入同一套社区服务。</p>
+        </article>
         <article id="wayfolio">
           <h3 lang="en">Wayfolio</h3>
           <p>为来华游客设计的旅行服务，连接行前规划、旅途中的探索与可以带回家的纸质旅行套装。</p>
