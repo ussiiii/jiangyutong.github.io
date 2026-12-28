@@ -1,28 +1,125 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Jiang Yutong — Portfolio</title>
-    <link rel="canonical" href="./public/" />
-    <meta http-equiv="refresh" content="0; url=./public/" />
-    <style>
-      html,
-      body {
-        margin: 0;
-        height: 100%;
-        background: #0e1012;
-        color: #c9f5df;
-        font-family: ui-monospace, "SF Mono", Menlo, monospace;
-        display: grid;
-        place-items: center;
-      }
-      a {
-        color: inherit;
-      }
-    </style>
-  </head>
-  <body>
-    <p>正在进入作品集… <a href="./public/">立即前往</a></p>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jiang Yutong · 设计作品集</title>
+<meta name="description" content="蒋宇童的作品集：信息服务设计、界面与图标系统、产品设计。包含 Pumpkin Loop、Wayfolio、智能衣橱图标、Metal Womb，以及信息架构、界面与产品课程项目。">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/home.css">
+</head>
+<body>
+
+<main class="opening">
+  <header class="site-header">
+    <a href="index.html">Jiang Yutong</a>
+    <nav>
+      <a href="#projects">项目</a>
+      <a href="#about">关于我</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </header>
+
+  <div class="board-stage">
+    <div class="board" aria-label="项目棋盘">
+      <a class="piece about" href="#about">
+        <span class="piece-face"><span class="token" aria-hidden="true"></span><span class="piece-label">关于</span></span>
+      </a>
+      <a class="piece wayfolio" href="service.html#wayfolio">
+        <span class="piece-face"><span class="token" aria-hidden="true"></span><span class="piece-label">Wayfolio</span></span>
+      </a>
+      <a class="piece wardrobe" href="icons.html">
+        <span class="piece-face"><span class="token" aria-hidden="true"></span><span class="piece-label">衣橱</span></span>
+      </a>
+      <a class="piece womb" href="service.html#metal-womb">
+        <span class="piece-face"><span class="token" aria-hidden="true"></span><span class="piece-label">Metal Womb</span></span>
+      </a>
+      <a class="piece pumpkin" href="service.html#pumpkin">
+        <span class="piece-face"><span class="token" aria-hidden="true"></span><span class="piece-label">Pumpkin Loop</span></span>
+      </a>
+      <a class="piece contact" href="#contact">
+        <span class="piece-face"><span class="token" aria-hidden="true"></span><span class="piece-label">联系</span></span>
+      </a>
+    </div>
+  </div>
+
+  <a class="explore" href="#projects">拖动棋子，或点击查看 ↓</a>
+</main>
+
+<div class="portfolio-sections">
+
+  <section id="projects">
+    <h2>精选项目</h2>
+
+    <article>
+      <div>
+        <h3><a href="service.html#pumpkin">Pumpkin Loop</a></h3>
+        <p class="meta">05.1 · 服务设计 · 个人 · 2026.02–04</p>
+      </div>
+      <p>把万圣节南瓜的购买、创作和回收接入同一套社区服务。</p>
+    </article>
+
+    <article>
+      <div>
+        <h3><a href="service.html#wayfolio">Wayfolio</a></h3>
+        <p class="meta">05.3 · 服务设计 · 2026</p>
+      </div>
+      <p>为来沪短途游客设计的旅行服务，连接行前规划、旅途中的探索与可以带回家的纸质旅行套装。</p>
+    </article>
+
+    <article>
+      <div>
+        <h3><a href="icons.html">智能衣橱图标</a></h3>
+        <p class="meta">03 · 图标系统 · 个人 · 2026</p>
+      </div>
+      <p>一套智能衣橱功能图标，涵盖衣物状态感知、个人风格识别和天气穿搭预测，经 15 人识别测试迭代。</p>
+    </article>
+
+    <article>
+      <div>
+        <h3><a href="service.html#metal-womb">Metal Womb</a></h3>
+        <p class="meta">05.2 · 思辨装置 · 2 人小组 · 2026</p>
+      </div>
+      <p>一件面向 2050 年的推想性交互装置，通过探头与心跳模拟引导观众体验和思考。</p>
+    </article>
+
+    <article>
+      <div>
+        <h3><a href="ia.html">豆瓣电影 · 情境选片</a></h3>
+        <p class="meta">01 · 信息架构 · 个人 · 2026</p>
+      </div>
+      <p>把“今晚看什么”做成一次条件选择：访谈、三个方案比较、信息架构与六屏原型。</p>
+    </article>
+
+    <article>
+      <div>
+        <h3><a href="coffee.html">咖啡小程序 · 口味画像</a></h3>
+        <p class="meta">02 · 图形界面 · 2 人合作 · 2026</p>
+      </div>
+      <p>用“探索—反馈—成长”的闭环，把不会表达的口味变成可以点的选项。</p>
+    </article>
+
+    <article>
+      <div>
+        <h3><a href="product.html">DENTISENSE</a></h3>
+        <p class="meta">04 · 产品设计 · 小组 · 2026.06</p>
+      </div>
+      <p>会监测口腔的磨牙玩具：把每天发生的啃咬，变成一次数据采集。</p>
+    </article>
+  </section>
+
+  <section id="about">
+    <h2>关于我</h2>
+    <p>我是蒋宇童，UI 与交互设计学生，工业设计背景。我关注数字界面如何与实体物件、线下服务协同：在电影与咖啡项目里，我把模糊的判断依据变成可以点击的选项；在图标与产品项目里，我用测试数据决定下一版改哪里。</p>
+  </section>
+
+  <section id="contact">
+    <h2>联系</h2>
+    <p><a href="https://github.com/ussiiii" target="_blank" rel="noreferrer">GitHub ↗</a></p>
+  </section>
+
+</div>
+
+<script src="assets/js/board.js"></script>
+</body>
 </html>
