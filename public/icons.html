@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>智能衣橱图标系统 — 图标设计 / 蒋宇童</title>
+<meta name="description" content="AI 智能衣橱功能图标系统：语义定义、统一网格、15 人识别测试与两轮迭代，识别率从 66.7% 提升到 86.7%。">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/case.css">
+<style>
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: clamp(28px, 4.5vw, 65px);
+    padding-block: 1.4rem;
+    border-block: 1px solid var(--case-line);
+  }
+  .stats b { display: block; font-size: clamp(1.9rem, 3.6vw, 3.2rem); font-weight: 740; letter-spacing: -.05em; line-height: 1; }
+  .stats span { display: block; margin-top: .5rem; font-size: .84rem; color: var(--muted); line-height: 1.45; }
+
+  .icon-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1px;
+    background: var(--case-line);
+    border: 1px solid var(--case-line);
+    margin-top: clamp(24px, 4vw, 48px);
+  }
+  .icon-grid figure { background: #e6f8eb; margin: 0; padding: 1.1rem .5rem .9rem; display: grid; place-items: center; gap: .45rem; text-align: center; }
+  .icon-grid img { width: clamp(40px, 5vw, 60px); height: auto; }
+  .icon-grid figcaption { margin: 0; font-size: .74rem; color: #3f5b48; line-height: 1.4; }
+  .icon-grid .idx { font-size: .68rem; letter-spacing: .1em; color: #6c8b76; }
+
+  @media (max-width: 720px) {
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .icon-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+</style>
+</head>
+<body class="case-document">
+<div class="case-page">
+
+  <header class="site-header">
+    <a href="index.html">Jiang Yutong</a>
+    <nav>
+      <a href="index.html#projects">项目</a>
+      <a href="index.html#about">关于我</a>
+      <a href="index.html#contact">联系</a>
+    </nav>
+  </header>
+
+  <section class="case-intro case-shell">
+    <p class="eyebrow">03 · 图标系统 · 个人项目 · 2026</p>
+    <h1>智能衣橱<br>十枚图标</h1>
+    <div class="intro-grid">
+      <p class="case-lede">图标难认，通常不是画得不好，而是“它到底指什么”没写清楚。</p>
+      <dl class="case-meta">
+        <div><dt>角色</dt><dd>语义定义 / 图标设计 / 用户测试</dd></div>
+        <div><dt>项目类型</dt><dd>课程作业（图标设计）</dd></div>
+        <div><dt>交付</dt><dd>10 枚图标、图标规范、测试报告、UI 应用</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <figure class="case-hero case-shell">
+    <img src="assets/img/icons/app-ui.png" alt="十枚功能图标应用在智能衣橱界面中的两屏">
+  </figure>
+
+  <nav class="case-nav case-shell">
+    <a href="#background">背景</a>
+    <a href="#semantics">语义</a>
+    <a href="#sketch">草图</a>
+    <a href="#system">系统</a>
+    <a href="#test">测试</a>
+    <a href="#iterate">迭代</a>
+    <a href="#todo">另一份测试</a>
+    <a href="#reflect">反思</a>
+  </nav>
+
+  <div class="stats">
+    <div><b>10</b><span>枚功能图标<br>覆盖 3 条功能体系</span></div>
+    <div><b>15</b><span>名测试用户<br>18–30 岁，男女 8 : 7</span></div>
+    <div><b>2</b><span>枚图标重画<br>各迭代 3 个方案</span></div>
+    <div><b>+20<span style="font-size:.5em">pp</span></b><span>复测识别率提升<br>66.7→86.7 / 73.3→93.3</span></div>
+  </div>
+
+  <section class="case-section case-shell" id="background">
+    <div class="section-heading">
+      <p class="eyebrow">背景</p>
+      <h2><span>功能在长，</span><span>语言没长。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>数字衣橱正在从“衣物记录 + 穿搭推荐”，扩展到状态感知、需求预测与可持续管理。新功能一个个加进来，图标的表达方式却没有跟上：有的画物品，有的画动作，有的干脆画了一个抽象符号。用户看到的不是一套系统，而是十个互不相干的贴纸。</p>
+    </div>
+    <div class="case-columns">
+      <article>
+        <h3>现实问题</h3>
+        <p>穿搭选择困难、衣物状态模糊、闲置率高——分别对应“决策支持”“状态感知”和“生命周期管理”三类新功能。</p>
+      </article>
+      <article>
+        <h3>竞品缺口</h3>
+        <p>Actofit 的功能表达直观，但缺少智能维度的分析；Whering 风格统一，但抽象符号偏多，语义要读文字才知道。</p>
+      </article>
+      <article>
+        <h3>设计机会</h3>
+        <p>建立一套清晰、易识别、有系统性的图标语言：同一网格、同一描边，同一套“对象 + 动作 + 判断”的语义规则。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="case-section case-shell" id="semantics">
+    <div class="section-heading">
+      <p class="eyebrow">语义</p>
+      <h2><span>先写清楚，</span><span>再画出来。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>每个图标在动手前都先写一行语义，格式是“对象 · 动作 · 判断”。这一行同时是绘图清单，也是测试时的标准答案——判对判错，就是拿它来对的。</p>
+    </div>
+    <table class="price-table" style="width:100%">
+      <caption>十枚功能图标的语义定义与所属体系</caption>
+      <thead>
+        <tr><th>编号</th><th>功能</th><th>语义（对象 · 动作 · 判断）</th><th>体系</th></tr>
+      </thead>
+      <tbody>
+        <tr><th>01</th><td>智能衣物扫描</td><td>衣物 · 扫描 · 识别</td><td>智能感知</td></tr>
+        <tr><th>02</th><td>衣物状态感知</td><td>衣物 · 毛球/污渍 · 状态</td><td>智能感知</td></tr>
+        <tr><th>03</th><td>个人风格画像</td><td>人物 · 风格 · 偏好</td><td>智能感知</td></tr>
+        <tr><th>04</th><td>个性穿搭生成</td><td>穿搭 · 组合 · 生成</td><td>智能穿搭</td></tr>
+        <tr><th>05</th><td>虚拟试衣</td><td>衣物 · 人像 · 试穿</td><td>智能穿搭</td></tr>
+        <tr><th>06</th><td>天气穿搭预测</td><td>天气 · 穿搭 · 预测</td><td>智能穿搭</td></tr>
+        <tr><th>07</th><td>舒适度预测</td><td>体感 · 舒适 · 预测</td><td>智能穿搭</td></tr>
+        <tr><th>08</th><td>闲置衣物识别</td><td>衣架 · 时间 · 闲置</td><td>智能管理</td></tr>
+        <tr><th>09</th><td>重复购买预警</td><td>两件衣物 · 重复 · 预警</td><td>智能管理</td></tr>
+        <tr><th>10</th><td>衣物寿命管理</td><td>衣物 · 寿命 · 状态</td><td>智能管理</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="case-section case-shell" id="sketch">
+    <div class="section-heading">
+      <p class="eyebrow">草图</p>
+      <h2><span>一张纸，</span><span>把可能性画穷。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>每个功能先画 3–6 个方向，再按三条标准筛：能不能一眼看出对象、能不能看出动作、缩小到 24px 还成不成立。纸上留下来的方案，才进矢量。</p>
+    </div>
+    <figure style="margin-top:clamp(28px,4.5vw,65px)">
+      <img src="assets/img/icons/sketch.png" alt="十枚图标的手绘草图，每个功能并排画出多个方向">
+      <figcaption>草图推演（原版面扫描）。同一功能的不同隐喻并排比较，旁边标注取舍理由。</figcaption>
+    </figure>
+  </section>
+
+  <section class="case-section case-shell" id="system">
+    <div class="section-heading">
+      <p class="eyebrow">系统</p>
+      <h2><span>同一套网格与描边。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>十枚图标共用一套网格、一种描边粗细、一致的圆角与外轮廓节奏；内部细节只用线条与负形表达，不加颜色也不加阴影——因为在界面里它们会和照片、色块抢注意力。</p>
+    </div>
+    <div class="icon-grid">
+      <figure><img src="assets/img/icons/01-smart-scan.png" alt="智能衣物扫描图标"><figcaption><span class="idx">01</span><br>智能衣物扫描</figcaption></figure>
+      <figure><img src="assets/img/icons/02-status.png" alt="衣物状态感知图标"><figcaption><span class="idx">02</span><br>衣物状态感知</figcaption></figure>
+      <figure><img src="assets/img/icons/03-profile.png" alt="个人风格画像图标"><figcaption><span class="idx">03</span><br>个人风格画像</figcaption></figure>
+      <figure><img src="assets/img/icons/04-outfit.png" alt="个性穿搭生成图标"><figcaption><span class="idx">04</span><br>个性穿搭生成</figcaption></figure>
+      <figure><img src="assets/img/icons/05-fitting.png" alt="虚拟试衣图标"><figcaption><span class="idx">05</span><br>虚拟试衣</figcaption></figure>
+      <figure><img src="assets/img/icons/06-weather.png" alt="天气穿搭预测图标"><figcaption><span class="idx">06</span><br>天气穿搭预测</figcaption></figure>
+      <figure><img src="assets/img/icons/07-comfort.png" alt="舒适度预测图标"><figcaption><span class="idx">07</span><br>舒适度预测</figcaption></figure>
+      <figure><img src="assets/img/icons/08-idle.png" alt="闲置衣物识别图标"><figcaption><span class="idx">08</span><br>闲置衣物识别</figcaption></figure>
+      <figure><img src="assets/img/icons/09-repurchase.png" alt="重复购买预警图标"><figcaption><span class="idx">09</span><br>重复购买预警</figcaption></figure>
+      <figure><img src="assets/img/icons/10-lifespan.png" alt="衣物寿命管理图标"><figcaption><span class="idx">10</span><br>衣物寿命管理</figcaption></figure>
+    </div>
+    <div class="case-copy" style="margin-top:2rem">
+      <p>规范里真正起作用的不是“好看”，是“同一位置的线在哪里”。十枚图标的外轮廓落在同一批参考线上，缩到 24px 时线条不会互相糊在一起，也不会因为某枚画得太满而显得比别的重。</p>
+    </div>
+  </section>
+
+  <section class="case-section case-shell" id="test">
+    <div class="section-heading">
+      <p class="eyebrow">测试</p>
+      <h2><span>十五个人，</span><span>不看文字猜功能。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>15 名 18–30 岁用户（男女 8 : 7），在不显示名称的情况下逐枚判断功能，并记录错误答案的类型。初测有 3 枚低于 87%，最低的只有 66.7%。</p>
+    </div>
+    <table class="price-table" style="width:100%">
+      <caption>初测结果 / 15 人判断，按识别率排序</caption>
+      <thead><tr><th>功能</th><th>正确人数</th><th>识别率</th><th>处理</th></tr></thead>
+      <tbody>
+        <tr><th>智能衣物扫描</th><td>14 / 15</td><td>93.3%</td><td>保留</td></tr>
+        <tr><th>个性穿搭生成</th><td>14 / 15</td><td>93.3%</td><td>保留</td></tr>
+        <tr><th>天气穿搭预测</th><td>14 / 15</td><td>93.3%</td><td>保留</td></tr>
+        <tr><th>个人风格画像</th><td>13 / 15</td><td>86.7%</td><td>保留</td></tr>
+        <tr><th>虚拟试衣</th><td>13 / 15</td><td>86.7%</td><td>保留</td></tr>
+        <tr><th>闲置衣物识别</th><td>13 / 15</td><td>86.7%</td><td>保留</td></tr>
+        <tr><th>衣物状态感知</th><td>12 / 15</td><td>80.0%</td><td>保留</td></tr>
+        <tr><th>舒适度预测</th><td>12 / 15</td><td>80.0%</td><td>保留</td></tr>
+        <tr><th>重复购买预警</th><td>10 / 15</td><td>66.7%</td><td>重画</td></tr>
+        <tr><th>衣物寿命管理</th><td>11 / 15</td><td>73.3%</td><td>重画</td></tr>
+      </tbody>
+    </table>
+    <figure style="margin-top:clamp(28px,4.5vw,65px)">
+      <img src="assets/img/icons/system-test.png" alt="重点图标迭代过程与测试结果版面">
+      <figcaption>测试方法与重点图标迭代（原版面）。右侧是两枚重点图标的三轮方案与用户误认原因。</figcaption>
+    </figure>
+  </section>
+
+  <section class="case-section case-shell" id="iterate">
+    <div class="section-heading">
+      <p class="eyebrow">迭代</p>
+      <h2><span>换掉的是隐喻，</span><span>不是线条。</span></h2>
+    </div>
+    <div class="case-columns two-columns">
+      <article>
+        <h3>A · 重复购买预警 66.7% → 86.7%</h3>
+        <p>方案一用波形符号，8 人误认为“健康监测”——缺少衣物语义。方案二换成放大镜，5 人读成“衣物搜索”——放大镜太通用，体现不出“重复”。最终方案用两件重叠的衣物 + 警告三角，先给对象，再给风险。</p>
+      </article>
+      <article>
+        <h3>B · 衣物寿命管理 73.3% → 93.3%</h3>
+        <p>方案一用循环叶子，6 人误认为“环保 / 可持续”。方案二用日历 + 衣物，4 人读成“穿搭计划”。最终方案保留衣物主体，用进度条表达寿命的状态变化。</p>
+      </article>
+    </div>
+    <div class="case-copy" style="margin-top:2rem">
+      <p>复测仍是同一套方法与标准：重复购买预警 13/15（86.7%，+20.0pp），衣物寿命管理 14/15（93.3%，+20.0pp）。两次样本都不大，所以我把结论说成“方向被验证”，而不是“已经定稿”。</p>
+    </div>
+  </section>
+
+  <section class="case-section case-shell" id="todo">
+    <div class="section-heading">
+      <p class="eyebrow">另一份测试</p>
+      <h2><span>符号和功能，</span><span>对不上。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>同一门课的另一份作业里，我用同样的方法测了番茄 ToDo 的两枚图标：15 名用户、5 部分问卷（基础信息 / 识别判断 / 理解依据 / 喜好评价 / 改进建议）。结果比预期更糟——两个功能的符号几乎传不到意思。</p>
+    </div>
+    <div class="stats">
+      <div><b>13.3%</b><span>「未来倒计时」正确识别<br>2 / 15 人</span></div>
+      <div><b>0%</b><span>「自习室」正确识别<br>0 / 15 人</span></div>
+      <div><b>66.7%</b><span>把倒计时读成<br>“目标管理 / 打卡”</span></div>
+      <div><b>80.0%</b><span>把自习室读成<br>“统计 / 时长 / 进度”</span></div>
+    </div>
+    <div class="visual-pair" style="margin-top:clamp(24px,4vw,48px)">
+      <figure>
+        <img src="assets/img/icons/test-result.png" alt="番茄 ToDo 两枚图标的识别测试结果">
+        <figcaption>识别结果（原作业）。两枚图标的正确率分别为 13.3% 与 0%。</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/icons/test-cause.png" alt="误读原因分析：用户把它读成了什么">
+        <figcaption>误读原因：用户不会说“看不懂”，而是猜一个最接近的功能。</figcaption>
+      </figure>
+    </div>
+    <div class="case-copy" style="margin-top:2rem">
+      <p>两次测试放在一起看，规律很清楚：<strong>用户读不懂图标时，不会怪图标，而是猜一个最接近的功能</strong>。所以图标设计的第一道工序不是画，是把“它到底代表什么”写成一句能被拒绝的话。</p>
+    </div>
+  </section>
+
+  <section class="case-section case-shell" id="reflect">
+    <div class="section-heading">
+      <p class="eyebrow">反思</p>
+      <h2><span>测试做了，</span><span>但还不够狠。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>15 人的样本能筛出“明显读不懂”的图标，但不足以支撑细微差别：86.7% 和 93.3% 之间那一个人，可能只是猜的。如果要继续做，我会把测试拆成两步——先做 5 人开放式命名，再做 30 人封闭式选择，前者找问题，后者给数字。</p>
+      <p>另一个遗憾是只重画了识别率最低的两枚。面向“感知”的三枚图标（扫描、状态、风格画像）语义跨度很大，却长得太像，这类系统性问题比单枚图标的对错更值得下一轮处理。</p>
+    </div>
+    <figure style="margin-top:clamp(28px,4.5vw,65px)">
+      <img src="assets/img/icons/poster.png" alt="智能衣橱图标系统完整版面，含背景、体系、草图、规范、系统与测试">
+      <figcaption>完整版面（297 × 610mm）：背景、功能体系、草图、规范、最终系统与用户测试压缩在一页里。</figcaption>
+    </figure>
+  </section>
+
+  <footer class="case-footer case-shell">
+    <a href="coffee.html">← 上一个：咖啡小程序 · 口味画像</a>
+    <a href="product.html">下一个：DENTISENSE →</a>
+  </footer>
+
+</div>
+<script src="assets/js/case.js"></script>
+</body>
+</html>

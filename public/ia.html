@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆瓣电影 · 情境选片 — 信息架构 / 蒋宇童</title>
+<meta name="description" content="豆瓣电影信息架构优化：从“什么好”到“什么适合我”。半结构访谈、三个方案比较、信息架构图与六屏原型。">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/case.css">
+</head>
+<body class="case-document">
+<div class="case-page">
+
+  <header class="site-header">
+    <a href="index.html">Jiang Yutong</a>
+    <nav>
+      <a href="index.html#projects">项目</a>
+      <a href="index.html#about">关于我</a>
+      <a href="index.html#contact">联系</a>
+    </nav>
+  </header>
+
+  <section class="case-intro case-shell">
+    <p class="eyebrow">01 · 信息架构 · 个人项目 · 2026</p>
+    <h1>豆瓣电影<br>情境选片</h1>
+    <div class="intro-grid">
+      <p class="case-lede">把“今晚看什么”，从一堆筛选条件变成三个问题。</p>
+      <dl class="case-meta">
+        <div><dt>角色</dt><dd>信息架构 / 线框 / 界面</dd></div>
+        <div><dt>项目类型</dt><dd>课程作业（信息架构设计）</dd></div>
+        <div><dt>交付</dt><dd>问题分析、三个方案板、信息架构图、六屏原型</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <figure class="case-hero case-shell wide-image">
+    <img src="assets/img/ia/scheme-1.png" alt="情境式快速匹配方案板上的三屏线框">
+  </figure>
+
+  <nav class="case-nav case-shell">
+    <a href="#problem">问题</a>
+    <a href="#research">调研</a>
+    <a href="#options">方案</a>
+    <a href="#structure">结构</a>
+    <a href="#screens">线框</a>
+    <a href="#reflect">反思</a>
+  </nav>
+
+  <section class="case-section case-shell" id="problem">
+    <div class="section-heading">
+      <p class="eyebrow">问题</p>
+      <h2><span>评分很高，</span><span>但不一定适合我。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>豆瓣的发现路径是按电影属性组织的：热度、评分、类型、地区。对“我想找一部悬疑片”很好用，但对“我今天加班到八点，只想看 90 分钟以内、不用动脑的片子”几乎帮不上忙——后者需要用户自己完成一次翻译。</p>
+    </div>
+    <div class="case-columns">
+      <article>
+        <h3>推荐依据同质化</h3>
+        <p>推荐以大众热度和评分为主。高分代表的是一群人的平均判断，而不是眼前这个人今晚的需求。</p>
+      </article>
+      <article>
+        <h3>筛选逻辑专业化</h3>
+        <p>筛选器以电影属性为中心，用户必须先把自己的真实需求转换成类型、地区、年代这些条件。</p>
+      </article>
+      <article>
+        <h3>决策链条冗长</h3>
+        <p>信息很丰富，但从“想看”到“决定看哪部”要经过列表、详情、评论、场次多个页面。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="case-section case-shell" id="research">
+    <div class="section-heading">
+      <p class="eyebrow">调研</p>
+      <h2><span>一位每月看两三次的</span><span>影院观众。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>我写了一份 14 个问题的半结构访谈提纲，分基础信息、核心行为、痛点问题、需求畅想和收尾判断五组，并留下了 1 份完整的访谈记录。受访者一个月看 2–3 次电影，几乎只在影院看，找片主要用猫眼和抖音：抖音负责被动发现，猫眼负责查场次和买票。</p>
+      <p><strong>“大众评分只能代表大部分人的评价，不一定代表适合我自己。”</strong>被问到痛点时，她的第一反应是“没有特别烦的地方”；但追问“踩没踩过雷”，问题立刻出现：信息都指向大众评价，没有一个告诉我“适不适合我”。</p>
+      <p><strong>放弃成本极低。</strong>“如果需要我填写特别多的信息才能开始推荐，或者操作特别复杂……我可能还是会直接用猫眼。”这条直接限制了方案的输入长度：最多三个问题。</p>
+      <p>调研的限制：只有 1 位受访者，结论是方向性的。它帮我排除了“大而全”的方案，但不能证明最终结构一定成立。</p>
+    </div>
+  </section>
+
+  <section class="case-section case-shell" id="options">
+    <div class="section-heading">
+      <p class="eyebrow">方案</p>
+      <h2><span>三条路径，</span><span>比的是输入成本。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>访谈里的三条约束——输入要少、结果要能解释、决定要快——直接变成评估维度。我先把三种完全不同的发现方式各做一版，再决定主线。</p>
+    </div>
+    <div class="visual-pair">
+      <figure>
+        <img src="assets/img/ia/scheme-1.png" alt="方案一：情境式快速匹配方案板">
+        <figcaption>方案一 · 情境式快速匹配：三组条件换一次结果，结果页带匹配度与推荐理由。</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/ia/scheme-2.png" alt="方案二：个性化电影 Feed 方案板">
+        <figcaption>方案二 · 个性化 Feed：靠喜欢／不喜欢的行为学习偏好。</figcaption>
+      </figure>
+    </div>
+    <figure class="wide-image" style="margin-top:clamp(18px,3vw,44px)">
+      <img src="assets/img/ia/scheme-3.png" alt="方案三：主题化探索方案板">
+      <figcaption>方案三 · 主题化探索：把“城市里的孤独时刻”这类情境做成合集，用编辑策划代替算法。</figcaption>
+    </figure>
+    <table class="price-table">
+      <caption>三个方案对比 / 评估维度来自访谈约束</caption>
+      <thead>
+        <tr><th>维度</th><th>方案一 情境匹配</th><th>方案二 个性化 Feed</th><th>方案三 主题探索</th></tr>
+      </thead>
+      <tbody>
+        <tr><th>用户输入</th><td>3 组条件，可跳过</td><td>零输入</td><td>零输入</td></tr>
+        <tr><th>决策速度</th><td>一步到结果</td><td>需浏览多条卡片</td><td>先选主题再判断</td></tr>
+        <tr><th>冷启动</th><td>不依赖历史数据</td><td>新用户没有画像</td><td>不依赖历史数据</td></tr>
+        <tr><th>解释成本</th><td>条件摘要可回溯</td><td>推荐理由缺证据</td><td>主题与个人匹配弱</td></tr>
+        <tr><th>结论</th><td>选为主线</td><td>保留为首页推荐</td><td>保留为探索入口</td></tr>
+      </tbody>
+    </table>
+    <div class="case-copy" style="margin-top:2.5rem">
+      <p>选方案一的原因很朴素：它是唯一一个“新用户打开就能用、用完知道为什么”的方案。方案二需要行为数据，方案三需要持续的编辑能力，两者都解决不了访谈里那句“填太多我就不用了”。</p>
+    </div>
+  </section>
+
+  <section class="case-section case-shell" id="structure">
+    <div class="section-heading">
+      <p class="eyebrow">结构</p>
+      <h2><span>把“情境”</span><span>接进现有导航。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>情境选片不是另做一个 App，而是插进豆瓣电影已有结构里的一条支线。结构只改了三层：入口（首页的第四个入口）、条件（观影需求设置）、结果（在线可看 / 影院热映两类结果）；电影详情是共用页面，只在评级信息里新增“匹配理由”与“注意事项”。</p>
+    </div>
+    <figure style="margin-top:clamp(28px,4.5vw,65px);background:#fff;padding:clamp(8px,1.5vw,18px);border:1px solid var(--case-line)">
+      <img src="assets/img/ia/sitemap.svg" alt="电影发现与选片模块信息架构图：首页、情境选片、匹配结果与共用详情页">
+      <figcaption>电影发现与选片模块信息架构（本次优化范围）。实线为归属关系，虚线为跨页面查看详情。</figcaption>
+    </figure>
+    <div class="case-columns">
+      <article>
+        <h3>两类结果共用一套卡片</h3>
+        <p>“在线可看”和“影院热映”字段一致：海报、片名、年份、类型、片长、豆瓣评分、匹配理由。区别只在“观看方式”。</p>
+      </article>
+      <article>
+        <h3>条件摘要一直可见</h3>
+        <p>结果页顶部保留“朋友 / 轻松 / 90 分钟以内”，点任意一项即可回到设置页修改，不用重走流程。</p>
+      </article>
+      <article>
+        <h3>详情页只加两行</h3>
+        <p>豆瓣评分旁并列“匹配度”，新增“你可能需要注意”——这是访谈里用户自己提出的说法。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="case-section case-shell" id="screens">
+    <div class="section-heading">
+      <p class="eyebrow">线框</p>
+      <h2><span>六屏，把判断依据</span><span>放在第一屏。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>原型是灰阶的，因为这一步验证信息顺序，不是配色。三套方案各画了一屏以上，最后按方案一的主线串成一条完整路径，并保留另外两屏作为对照。</p>
+    </div>
+    <div class="case-columns" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+      <figure>
+        <img src="assets/img/ia/proto-1.png" alt="情境设置页：和谁看、氛围、时间">
+        <figcaption>01 情境设置：和谁看 / 氛围 / 时间，三组条件始终可跳过。</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/ia/proto-2.png" alt="匹配结果页：12 部电影与匹配度">
+        <figcaption>02 匹配结果：“为你找到 12 部”，每张卡片可展开“为什么推荐给你？”。</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/ia/proto-3.png" alt="方案二个性化 Feed 页">
+        <figcaption>03 方案二对照：信息流 + 喜欢／不喜欢，用行为数据换推荐精度。</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/ia/proto-4.png" alt="电影详情页：评分与匹配度并列">
+        <figcaption>04 共用详情页：豆瓣评分 8.5 与匹配度并列，新增“你可能需要注意”。</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/ia/proto-5.png" alt="方案三主题探索页">
+        <figcaption>05 方案三对照：主题合集入口，如“城市里的孤独时刻”“公路电影”。</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/ia/proto-6.png" alt="主题合集详情页">
+        <figcaption>06 主题合集：电影列表与标签，解释“为什么这些片放在一起”。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="case-section case-shell" id="reflect">
+    <div class="section-heading">
+      <p class="eyebrow">反思</p>
+      <h2><span>没做完的部分。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>这个作业停在了原型，没有做可用性测试。最大的缺口是：匹配度这个数字本身没有依据。原型里的“92%”只是占位，要真上线，得先定义它由哪些维度加权、用什么话术解释，否则“匹配度”会变成另一个新的“大众评分”。</p>
+      <p>下一步是做两件事：把访谈从 1 人扩到 6–8 人，覆盖“只在流媒体看”和“每周都进影院”两类人；用 Treejack 做一次结构测试，给用户“今晚和朋友、想轻松一点、两小时以内”这样的任务，看他们能不能不被引导地走到结果页。</p>
+    </div>
+  </section>
+
+  <footer class="case-footer case-shell">
+    <a href="index.html">← 全部项目</a>
+    <a href="coffee.html">下一个：咖啡小程序 →</a>
+  </footer>
+
+</div>
+<script src="assets/js/case.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2800" height="1980" viewBox="0 0 2800 1980"><rect width="100%" height="100%" fill="white"/>
+<text x="80" y="80.0" dominant-baseline="central" text-anchor="start" font-family="STHeiti, PingFang SC, sans-serif" font-size="48" font-weight="700" fill="#363636">电影发现与选片模块信息架构</text>
+<text x="80" y="142.0" dominant-baseline="central" text-anchor="start" font-family="STHeiti, PingFang SC, sans-serif" font-size="26" font-weight="400" fill="#777777">仅展示本次优化范围｜实线：归属关系；虚线：跨页面查看详情</text>
+<rect x="70" y="900" width="290" height="110" rx="16" fill="#12162f" stroke="#12162f" stroke-width="2"/>
+<text x="215.0" y="933.25" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="30" font-weight="700" fill="white">豆瓣电影</text>
+<text x="215.0" y="976.75" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="30" font-weight="700" fill="white">电影发现与选片</text>
+<rect x="475" y="430" width="280" height="100" rx="16" fill="#ffd7d2" stroke="#909090" stroke-width="2"/>
+<text x="615.0" y="480.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="35" font-weight="700" fill="#363636">首页</text>
+<path d="M360,955.0 C417.5,955.0 417.5,480.0 475,480.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="475" y="1335" width="280" height="110" rx="16" fill="#cce4ff" stroke="#909090" stroke-width="2"/>
+<text x="615.0" y="1366.075" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="33" font-weight="700" fill="#363636">电影详情</text>
+<text x="615.0" y="1413.925" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="33" font-weight="700" fill="#363636">共用页面</text>
+<path d="M360,955.0 C417.5,955.0 417.5,1390.0 475,1390.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="880" y="235" width="300" height="80" rx="16" fill="#fff0eb" stroke="#909090" stroke-width="2"/>
+<text x="1030.0" y="275.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="30" font-weight="700" fill="#363636">观看模式</text>
+<path d="M755,480.0 C817.5,480.0 817.5,275.0 880,275.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1320" y="235" width="390" height="80" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1515.0" y="275.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="27" font-weight="400" fill="#363636">在线可看 ／ 影院热映</text>
+<path d="M1180,275.0 C1250.0,275.0 1250.0,275.0 1320,275.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="880" y="350" width="300" height="80" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1030.0" y="390.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="27" font-weight="400" fill="#363636">搜索入口</text>
+<path d="M755,480.0 C817.5,480.0 817.5,390.0 880,390.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="880" y="465" width="300" height="80" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1030.0" y="505.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="27" font-weight="400" fill="#363636">推荐内容</text>
+<path d="M755,480.0 C817.5,480.0 817.5,505.0 880,505.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1320" y="465" width="390" height="80" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1515.0" y="505.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="27" font-weight="400" fill="#363636">今日推荐 ／ 热映推荐等</text>
+<path d="M1180,505.0 C1250.0,505.0 1250.0,505.0 1320,505.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="880" y="720" width="300" height="90" rx="16" fill="#ffe5c6" stroke="#909090" stroke-width="2"/>
+<text x="1030.0" y="765.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="32" font-weight="700" fill="#363636">情境选片</text>
+<path d="M755,480.0 C817.5,480.0 817.5,765.0 880,765.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1320" y="620" width="320" height="90" rx="16" fill="#fff0df" stroke="#909090" stroke-width="2"/>
+<text x="1480.0" y="665.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="30" font-weight="700" fill="#363636">观影需求设置</text>
+<path d="M1180,765.0 C1250.0,765.0 1250.0,665.0 1320,665.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1790" y="535" width="390" height="70" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1985.0" y="570.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="24" font-weight="400" fill="#363636">同行人：个人／朋友／情侣／家人</text>
+<path d="M1640,665.0 C1715.0,665.0 1715.0,570.0 1790,570.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1790" y="625" width="390" height="70" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1985.0" y="660.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="27" font-weight="400" fill="#363636">氛围偏好</text>
+<path d="M1640,665.0 C1715.0,665.0 1715.0,660.0 1790,660.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1790" y="715" width="390" height="70" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1985.0" y="750.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="27" font-weight="400" fill="#363636">可用时间</text>
+<path d="M1640,665.0 C1715.0,665.0 1715.0,750.0 1790,750.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1320" y="875" width="320" height="90" rx="16" fill="#fff1a7" stroke="#909090" stroke-width="2"/>
+<text x="1480.0" y="920.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="30" font-weight="700" fill="#363636">匹配结果</text>
+<path d="M1180,765.0 C1250.0,765.0 1250.0,920.0 1320,920.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1790" y="840" width="320" height="80" rx="16" fill="#fff8d4" stroke="#909090" stroke-width="2"/>
+<text x="1950.0" y="880.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="28" font-weight="700" fill="#363636">在线可看结果</text>
+<path d="M1640,920.0 C1715.0,920.0 1715.0,880.0 1790,880.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="2260" y="815" width="440" height="125" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="2480.0" y="858.65" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="26" font-weight="400" fill="#363636">电影列表 ／ 匹配度</text>
+<text x="2480.0" y="896.35" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="26" font-weight="400" fill="#363636">条件摘要</text>
+<path d="M2110,880.0 C2185.0,880.0 2185.0,877.5 2260,877.5" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1790" y="950" width="320" height="80" rx="16" fill="#fff8d4" stroke="#909090" stroke-width="2"/>
+<text x="1950.0" y="990.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="28" font-weight="700" fill="#363636">影院热映结果</text>
+<path d="M1640,920.0 C1715.0,920.0 1715.0,990.0 1790,990.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="2260" y="950" width="440" height="125" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="2480.0" y="993.65" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="26" font-weight="400" fill="#363636">地区 ／ 电影列表</text>
+<text x="2480.0" y="1031.35" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="26" font-weight="400" fill="#363636">排序与筛选</text>
+<path d="M2110,990.0 C2185.0,990.0 2185.0,1012.5 2260,1012.5" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="880" y="1160" width="300" height="75" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1030.0" y="1197.5" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="29" font-weight="400" fill="#363636">基础资料</text>
+<path d="M755,1390.0 C817.5,1390.0 817.5,1197.5 880,1197.5" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1320" y="1160" width="670" height="75" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1655.0" y="1197.5" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="27" font-weight="400" fill="#363636">片名、海报、年份、类型、片长</text>
+<path d="M1180,1197.5 C1250.0,1197.5 1250.0,1197.5 1320,1197.5" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="880" y="1280" width="300" height="75" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1030.0" y="1317.5" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="29" font-weight="400" fill="#363636">评价信息</text>
+<path d="M755,1390.0 C817.5,1390.0 817.5,1317.5 880,1317.5" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1320" y="1280" width="670" height="75" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1655.0" y="1317.5" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="27" font-weight="400" fill="#363636">豆瓣评分、匹配理由、注意事项</text>
+<path d="M1180,1317.5 C1250.0,1317.5 1250.0,1317.5 1320,1317.5" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="880" y="1400" width="300" height="75" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1030.0" y="1437.5" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="29" font-weight="400" fill="#363636">内容信息</text>
+<path d="M755,1390.0 C817.5,1390.0 817.5,1437.5 880,1437.5" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1320" y="1400" width="670" height="75" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1655.0" y="1437.5" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="27" font-weight="400" fill="#363636">剧情简介、演职人员</text>
+<path d="M1180,1437.5 C1250.0,1437.5 1250.0,1437.5 1320,1437.5" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="880" y="1520" width="300" height="75" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1030.0" y="1557.5" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="29" font-weight="400" fill="#363636">记录操作</text>
+<path d="M755,1390.0 C817.5,1390.0 817.5,1557.5 880,1557.5" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1320" y="1520" width="670" height="75" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1655.0" y="1557.5" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="27" font-weight="400" fill="#363636">想看、收藏</text>
+<path d="M1180,1557.5 C1250.0,1557.5 1250.0,1557.5 1320,1557.5" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="880" y="1710" width="300" height="90" rx="16" fill="#ded3ff" stroke="#909090" stroke-width="2"/>
+<text x="1030.0" y="1755.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="31" font-weight="700" fill="#363636">观看方式</text>
+<path d="M755,1390.0 C817.5,1390.0 817.5,1755.0 880,1755.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1320" y="1650" width="360" height="75" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="1500.0" y="1687.5" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="27" font-weight="400" fill="#363636">在线可看：观看入口</text>
+<path d="M1180,1755.0 C1250.0,1755.0 1250.0,1687.5 1320,1687.5" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1320" y="1790" width="360" height="85" rx="16" fill="#eee7ff" stroke="#909090" stroke-width="2"/>
+<text x="1500.0" y="1832.5" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="29" font-weight="700" fill="#363636">影院与场次选择</text>
+<path d="M1180,1755.0 C1250.0,1755.0 1250.0,1832.5 1320,1832.5" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1850" y="1745" width="440" height="70" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="2070.0" y="1780.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="26" font-weight="400" fill="#363636">日期选择 ／ 影院信息与筛选</text>
+<path d="M1680,1832.5 C1765.0,1832.5 1765.0,1780.0 1850,1780.0" fill="none" stroke="#999999" stroke-width="2"/>
+<rect x="1850" y="1840" width="440" height="70" rx="16" fill="#fff" stroke="#909090" stroke-width="2"/>
+<text x="2070.0" y="1875.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="27" font-weight="400" fill="#363636">场次与票价</text>
+<path d="M1680,1832.5 C1765.0,1832.5 1765.0,1875.0 1850,1875.0" fill="none" stroke="#999999" stroke-width="2"/>
+<polyline points="1480,965 1480,1100 805,1100 805,1390 755,1390" fill="none" stroke="#7c8aa7" stroke-width="3" stroke-dasharray="9 9"/>
+<text x="1090" y="1070.0" dominant-baseline="central" text-anchor="middle" font-family="STHeiti, PingFang SC, sans-serif" font-size="24" font-weight="400" fill="#68758e">两类结果均可查看电影详情</text>
+<text x="80" y="1940.0" dominant-baseline="central" text-anchor="start" font-family="STHeiti, PingFang SC, sans-serif" font-size="24" font-weight="400" fill="#777777">说明：修改条件属于返回需求设置的操作，见原型流程图；本图不补充原型中尚未展示的选座、订单与支付。</text>
+</svg>

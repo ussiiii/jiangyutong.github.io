@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>咖啡小程序 · 口味画像 — 图形界面 / 蒋宇童</title>
+<meta name="description" content="咖啡品牌小程序设计：认知模糊、表达困难、选择困难三个问题，用“探索—反馈—成长”的闭环与 20 屏界面解决。">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/case.css">
+</head>
+<body class="case-document">
+<div class="case-page">
+
+  <header class="site-header">
+    <a href="index.html">Jiang Yutong</a>
+    <nav>
+      <a href="index.html#projects">项目</a>
+      <a href="index.html#about">关于我</a>
+      <a href="index.html#contact">联系</a>
+    </nav>
+  </header>
+
+  <section class="case-intro case-shell">
+    <p class="eyebrow">02 · 图形界面 · 2 人合作 · 2026</p>
+    <h1>咖啡小程序<br>口味画像</h1>
+    <div class="intro-grid">
+      <p class="case-lede">用户不是没有口味，而是没有语言。</p>
+      <dl class="case-meta">
+        <div><dt>角色</dt><dd>调研 / 功能架构 / 界面</dd></div>
+        <div><dt>团队</dt><dd>蒋宇童、王妤宸</dd></div>
+        <div><dt>交付</dt><dd>调研报告、功能架构、任务流程、线框、20 屏界面</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <figure class="case-hero case-shell">
+    <img src="assets/img/coffee/wire.jpg" alt="咖啡小程序全部页面的交互线框图">
+  </figure>
+
+  <nav class="case-nav case-shell">
+    <a href="#problem">问题</a>
+    <a href="#research">调研</a>
+    <a href="#competitor">竞品</a>
+    <a href="#entry">切入点</a>
+    <a href="#flow">结构与流程</a>
+    <a href="#ui">界面</a>
+    <a href="#reflect">反思</a>
+  </nav>
+
+  <section class="case-section case-shell" id="problem">
+    <div class="section-heading">
+      <p class="eyebrow">问题</p>
+      <h2><span>三道墙，</span><span>都挡在“第一杯”之前。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>起点是一个很具体的观察：咖啡新手站在菜单前，不是不想选，而是不知道从哪一步开始。调研之后，我们把障碍拆成三层——认知、表达、选择。用 HMW 收敛之后，核心被重新定义：障碍其实是<strong>不确定性</strong>，不是信息不足。</p>
+    </div>
+    <div class="case-columns">
+      <article>
+        <h3>认知模糊</h3>
+        <p>分不清“酸、苦、醇厚、回甘”对应的实际味道，也不知道自己偏好的边界在哪里。</p>
+      </article>
+      <article>
+        <h3>表达困难</h3>
+        <p>即使有模糊偏好，也说不出可以被系统识别的话，最后只能按图片或价格下单。</p>
+      </article>
+      <article>
+        <h3>选择困难</h3>
+        <p>菜单按产品排列，规格、温度、浓度层层叠加，每次点单都是一次重新决策，经验无法积累。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="case-section case-shell" id="research">
+    <div class="section-heading">
+      <p class="eyebrow">调研</p>
+      <h2><span>“咖啡盲盒型选手”。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>我们做了 2 场用户访谈，把典型用户收成一个画像：<strong>咖啡盲盒型选手</strong>。她每天喝咖啡，但动机是提神，不是品鉴；她被动地喝，随缘开盲盒，没有固定选择标准；她也明确拒绝复杂操作——只愿意点“喜欢 / 不喜欢”，剩下的交给系统。</p>
+    </div>
+    <div class="visual-pair">
+      <figure>
+        <img src="assets/img/coffee/persona.png" alt="用户画像：咖啡盲盒型选手">
+        <figcaption>用户画像（原报告）。“拒绝复杂操作，想要极简的反馈方式”是这个项目最重要的一句话。</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/coffee/hmw.png" alt="HMW 推导表：Who / Problem / Opportunity / Outcome">
+        <figcaption>HMW 推导：Who / Problem / Opportunity / Outcome 四栏，把“信息不足”改成“不确定性”。</figcaption>
+      </figure>
+    </div>
+    <div class="case-copy" style="margin-top:clamp(28px,4vw,48px)">
+      <p>据此收敛的设计问题：<strong>如何让“第一次尝新”足够安全，让偏好在几次点单之后自己浮现？</strong>这个问法直接决定了交互预算——反馈最多两步，学习内容不单独成页。</p>
+    </div>
+  </section>
+
+  <section class="case-section case-shell" id="competitor">
+    <div class="section-heading">
+      <p class="eyebrow">竞品</p>
+      <h2><span>两种成熟，</span><span>两种缺口。</span></h2>
+    </div>
+    <table class="price-table">
+      <caption>竞品拆解 / 直接竞品与体验参考各一</caption>
+      <thead>
+        <tr><th>对象</th><th>类型</th><th>做得好的部分</th><th>对我们意味着</th></tr>
+      </thead>
+      <tbody>
+        <tr><th>星巴克中国</th><td>直接竞品</td><td>点单链路成熟，规格、定制、会员体系完整</td><td>口味表达仍以产品名与规格为主</td></tr>
+        <tr><th>Nespresso</th><td>体验参考</td><td>用强度、香气描述与口味测试帮用户建立认知</td><td>更偏零售场景，缺少点单后的反馈闭环</td></tr>
+      </tbody>
+    </table>
+    <div class="case-copy" style="margin-top:2.5rem">
+      <p>结论：市场不缺“把咖啡卖出去”的界面，缺的是“把一次点单变成一条偏好记录”的界面。这正好对应我们的三个模块——探索、反馈、成长。</p>
+    </div>
+  </section>
+
+  <section class="case-section case-shell" id="entry">
+    <div class="section-heading">
+      <p class="eyebrow">切入点</p>
+      <h2><span>探索 → 反馈 → 成长。</span></h2>
+    </div>
+    <div class="case-columns">
+      <article>
+        <h3>探索 · 把抽象口味变成两步选择</h3>
+        <p>初次进入只做一次轻量口味选择，用“探索步幅”表达愿意尝试的程度；推荐时给出匹配度与风味标签，让人在点之前就能预判味道。</p>
+      </article>
+      <article>
+        <h3>反馈 · 只问“这一杯怎么样”</h3>
+        <p>喝完给三档感受，再逐项确认酸、苦、香的方向。全部是可点选的选项，不需要打字，也不需要回忆专业词汇。</p>
+      </article>
+      <article>
+        <h3>成长 · 让画像自己长出来</h3>
+        <p>口味画像用雷达图呈现，反馈之后立即可见变化；成长主页与成就体系承接长期动机。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="case-section case-shell" id="flow">
+    <div class="section-heading">
+      <p class="eyebrow">结构与流程</p>
+      <h2><span>四个模块，</span><span>一条主任务。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>功能架构收敛为四个模块：首页、点餐、成长、我的。探索、反馈、画像三条支线分别落在首页与成长里，点餐保持最短路径——不让“探索”挡住“我现在就要一杯美式”。</p>
+    </div>
+    <figure style="margin-top:clamp(28px,4.5vw,65px)">
+      <img src="assets/img/coffee/arch.png" alt="咖啡小程序功能架构图：首页、点餐、成长、我的">
+      <figcaption>功能架构图（原文件）。首页 / 点餐 / 成长 / 我的四条主分支，及各自的二级功能。</figcaption>
+    </figure>
+    <figure style="margin-top:clamp(28px,4.5vw,65px)">
+      <img src="assets/img/coffee/flow.png" alt="主要任务流程图：从进入小程序到完成点单">
+      <figcaption>主要任务流程图：反馈节点插在“饮用后”，不打断下单流程。</figcaption>
+    </figure>
+  </section>
+
+  <section class="case-section case-shell" id="ui">
+    <div class="section-heading">
+      <p class="eyebrow">界面</p>
+      <h2><span>20 屏，</span><span>把反馈做轻。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>视觉上用低饱和的暖色调承接口感，卡片圆角与克制的中文排版权重让界面更像一本饮品手册，而不是电商货架。下面是主路径上的 14 屏。</p>
+    </div>
+    <div class="case-columns" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+      <figure><img src="assets/img/coffee/screen-00_开屏页.png" alt="开屏页"><figcaption>00 开屏：用一杯咖啡的质感定调。</figcaption></figure>
+      <figure><img src="assets/img/coffee/screen-03_初步口味选择.png" alt="初步口味选择"><figcaption>03 初步口味选择：第一次进入的轻量问卷。</figcaption></figure>
+      <figure><img src="assets/img/coffee/screen-04_探索步幅.png" alt="探索步幅"><figcaption>04 探索步幅：用一档滑块表达“愿意尝多新”。</figcaption></figure>
+      <figure><img src="assets/img/coffee/screen-05_匹配推荐.png" alt="匹配推荐"><figcaption>05 匹配推荐：结果带匹配度与风味标签。</figcaption></figure>
+      <figure><img src="assets/img/coffee/screen-07_风味对比.png" alt="风味对比"><figcaption>07 风味对比：两杯并列，把差别说清楚。</figcaption></figure>
+      <figure><img src="assets/img/coffee/screen-08_咖啡详情.png" alt="咖啡详情"><figcaption>08 咖啡详情：风味描述与推荐理由同屏。</figcaption></figure>
+      <figure><img src="assets/img/coffee/screen-09_点单首页.png" alt="点单首页"><figcaption>09 点单首页：菜单与门店，最短下单路径。</figcaption></figure>
+      <figure><img src="assets/img/coffee/screen-10_饮品规格.png" alt="饮品规格"><figcaption>10 饮品规格：规格、温度、浓度集中在一屏。</figcaption></figure>
+      <figure><img src="assets/img/coffee/screen-13_饮用感受.png" alt="饮用感受"><figcaption>13 饮用感受：三档反馈，不打断动线。</figcaption></figure>
+      <figure><img src="assets/img/coffee/screen-14_风味反馈.png" alt="风味反馈"><figcaption>14 风味反馈：逐项确认酸、苦、香的方向。</figcaption></figure>
+      <figure><img src="assets/img/coffee/screen-17_反馈结果.png" alt="反馈结果"><figcaption>17 反馈结果：这一杯如何改变了画像。</figcaption></figure>
+      <figure><img src="assets/img/coffee/screen-18_口味画像.png" alt="口味画像"><figcaption>18 口味画像：雷达图呈现个人风味结构。</figcaption></figure>
+      <figure><img src="assets/img/coffee/screen-16_成长主页.png" alt="成长主页"><figcaption>16 成长主页：把“再试一杯”变成有进展的事。</figcaption></figure>
+      <figure><img src="assets/img/coffee/screen-20_我的.png" alt="我的"><figcaption>20 我的：订单、收藏与画像入口。</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="case-section case-shell" id="reflect">
+    <div class="section-heading">
+      <p class="eyebrow">反思</p>
+      <h2><span>还没验证的部分。</span></h2>
+    </div>
+    <div class="case-copy">
+      <p>项目做到了“界面能走通”，但还没做可用性测试，所以“探索步幅”这个自造概念是否被理解、两步反馈是否真的比三步更轻，目前只有访谈和逻辑推演支撑。</p>
+      <p>另一个风险是画像的可信度：如果反馈只有“喜欢 / 不喜欢”两档，画像很容易被一两杯异常的口味带偏。下一版会加入“这一杯是异常值”的轻量标记，并给画像加一条置信度说明。</p>
+    </div>
+  </section>
+
+  <footer class="case-footer case-shell">
+    <a href="ia.html">← 上一个：豆瓣电影 · 情境选片</a>
+    <a href="icons.html">下一个：智能衣橱图标 →</a>
+  </footer>
+
+</div>
+<script src="assets/js/case.js"></script>
+</body>
+</html>
